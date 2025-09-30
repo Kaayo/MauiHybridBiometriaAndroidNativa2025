@@ -1,0 +1,32 @@
+﻿@page "/"
+@inject MauiHybridBiometria2025.Interfaces.IBiometriaService BiometriaService
+@inject IJSRuntime JS
+
+<h3>Login</h3>
+
+<button @onclick="Autenticar">Login com Biometria</button>
+
+<RadzenButton Click="@ButtonClicked" Text="Hi"></RadzenButton>
+@code {
+    void ButtonClicked()
+    {
+        // Handle the Click event of RadzenButton
+    }
+}
+
+@code {
+    private async Task Autenticar()
+    {
+        if (!BiometriaService.PodeAutenticar())
+        {
+            await JS.InvokeVoidAsync("alert", "Biometria não disponível");
+            return;
+        }
+
+        bool sucesso = await BiometriaService.AutenticarAsync("Login", "Confirme sua identidade");
+        if (sucesso)
+            await JS.InvokeVoidAsync("alert", "Autenticado com sucesso!");
+        else
+            await JS.InvokeVoidAsync("alert", "Falha na autenticação.");
+    }
+}

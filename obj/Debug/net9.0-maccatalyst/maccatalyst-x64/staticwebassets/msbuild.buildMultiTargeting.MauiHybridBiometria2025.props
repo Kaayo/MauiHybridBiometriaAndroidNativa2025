@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MauiHybridBiometria2025.props" />
+</Project>

@@ -1,0 +1,8 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+F:\projetos\csharp\MauiHybridBiometria2025\wwwroot\css\app.css
+F:\projetos\csharp\MauiHybridBiometria2025\wwwroot\css\bootstrap\bootstrap.min.css
+F:\projetos\csharp\MauiHybridBiometria2025\wwwroot\css\bootstrap\bootstrap.min.css.map
+F:\projetos\csharp\MauiHybridBiometria2025\wwwroot\index.html

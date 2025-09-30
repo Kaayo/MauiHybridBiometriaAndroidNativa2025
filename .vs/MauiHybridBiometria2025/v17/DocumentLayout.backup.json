@@ -1,0 +1,146 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|f:\\projetos\\csharp\\mauihybridbiometria2025\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|solutionrelative:wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|f:\\projetos\\csharp\\mauihybridbiometria2025\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|f:\\projetos\\csharp\\mauihybridbiometria2025\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|f:\\projetos\\csharp\\mauihybridbiometria2025\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|f:\\projetos\\csharp\\mauihybridbiometria2025\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|solutionrelative:components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|f:\\projetos\\csharp\\mauihybridbiometria2025\\platforms\\android\\services\\biometriaandroidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A491EE0-FC8A-4444-A996-9C9D80E8C4BA}|MauiHybridBiometria2025.csproj|solutionrelative:platforms\\android\\services\\biometriaandroidservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{a2c8b774-0984-495f-8428-e6140b2d66e0}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:323948898:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "wwwroot\\index.html",
+              "ToolTip": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\wwwroot\\index.html",
+              "RelativeToolTip": "wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-09-29T22:08:50.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T22:08:35.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "Components\\_Imports.razor",
+              "ToolTip": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Components\\_Imports.razor",
+              "RelativeToolTip": "Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T22:08:24.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T17:34:32.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BiometriaAndroidService.cs",
+              "DocumentMoniker": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Platforms\\Android\\Services\\BiometriaAndroidService.cs",
+              "RelativeDocumentMoniker": "Platforms\\Android\\Services\\BiometriaAndroidService.cs",
+              "ToolTip": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Platforms\\Android\\Services\\BiometriaAndroidService.cs",
+              "RelativeToolTip": "Platforms\\Android\\Services\\BiometriaAndroidService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T17:15:59.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.razor",
+              "DocumentMoniker": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "F:\\projetos\\csharp\\MauiHybridBiometria2025\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T16:25:57.606Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
